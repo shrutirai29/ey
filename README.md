@@ -14,7 +14,7 @@ Frontline workers across India's utilities, infrastructure, manufacturing, and f
 
 ## Submission Artifacts
 - **Proposal Document (PDF):** [`FIELDPROOF_AI_EY_Techathon_7_Proposal.pdf`](./FIELDPROOF_AI_EY_Techathon_7_Proposal.pdf)
-- **Product Film (2:45, 1080p MP4):** [`FIELDPROOF_AI_EY_Techathon_7.mp4`](./FIELDPROOF_AI_EY_Techathon_7.mp4)
+- **Product Film (2:45, 1080p):** [Watch on YouTube](https://youtu.be/jyAlUAyRwRo) (`FIELDPROOF_AI_EY_Techathon_7.mp4`)
 - **Subtitles:** [`FIELDPROOF_AI_subtitles.srt`](./FIELDPROOF_AI_subtitles.srt)
 - **Narration Script & Edit Plan:** [`FIELDPROOF_AI_narration_script.md`](./FIELDPROOF_AI_narration_script.md) · [`FIELDPROOF_AI_scene_edit_plan.md`](./FIELDPROOF_AI_scene_edit_plan.md)
 
